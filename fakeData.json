@@ -1,0 +1,70 @@
+{
+  "product": [
+    {
+      "id": 1,
+      "brand": "Apple",
+      "model": "MacBook Air M2",
+      "processor": "Apple M2",
+      "ram": "8GB",
+      "storage": "256GB SSD",
+      "price": 999,
+      "screenSize": "13.6 inch",
+      "os": "macOS"
+    },
+    {
+      "id": 2,
+      "brand": "Dell",
+      "model": "XPS 13",
+      "processor": "Intel Core i7-1260P",
+      "ram": "16GB",
+      "storage": "512GB SSD",
+      "price": 1299,
+      "screenSize": "13.4 inch",
+      "os": "Windows 11"
+    },
+    {
+      "id": 3,
+      "brand": "HP",
+      "model": "Spectre x360",
+      "processor": "Intel Core i5-1235U",
+      "ram": "8GB",
+      "storage": "512GB SSD",
+      "price": 1199,
+      "screenSize": "13.5 inch",
+      "os": "Windows 11"
+    },
+    {
+      "id": 4,
+      "brand": "Lenovo",
+      "model": "ThinkPad X1 Carbon Gen 10",
+      "processor": "Intel Core i7-1260P",
+      "ram": "16GB",
+      "storage": "1TB SSD",
+      "price": 1499,
+      "screenSize": "14 inch",
+      "os": "Windows 11"
+    },
+    {
+      "id": 5,
+      "brand": "Asus",
+      "model": "ROG Zephyrus G14",
+      "processor": "AMD Ryzen 7 6800HS",
+      "ram": "16GB",
+      "storage": "1TB SSD",
+      "price": 1599,
+      "screenSize": "14 inch",
+      "os": "Windows 11"
+    },
+    {
+      "id": 6,
+      "brand": "Acer",
+      "model": "Aspire 5",
+      "processor": "Intel Core i5-1240P",
+      "ram": "8GB",
+      "storage": "256GB SSD",
+      "price": 599,
+      "screenSize": "15.6 inch",
+      "os": "Windows 11"
+    }
+  ]
+}
